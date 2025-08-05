@@ -1,0 +1,45 @@
+# Entorno virtual
+venv/
+venv_tienda/
+.env
+*.env
+
+# Archivos de base de datos (si usas SQLite)
+*.sqlite3
+
+# Archivos de Python compilados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de log
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuraciones de editores
+.vscode/
+.idea/
+
+# Archivos de migraciones innecesarios
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# Archivos de medios subidos por el usuario
+/media/
+imagenes_productos/media/
+imagenes_productos/__pycache__/
+
+# Archivos de test o cachés
+*.coverage
+*.testresult
+
+# Archivos de administración de paquetes
+pip-log.txt
+npm-debug.log
+
+# Archivos temporales
+*.tmp
+*.bak

@@ -1,0 +1,29 @@
+# Backend (Django)
+backend/venv_tienda/
+backend/mi_tienda/db.sqlite3
+backend/mi_tienda/__pycache__/
+backend/*/__pycache__/
+backend/*/migrations/__pycache__/
+backend/media/
+backend/.env
+
+# Frontend (React)
+frontend/node_modules/
+frontend/build/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
